@@ -3,57 +3,290 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CORNER: weight cut coach for fighters</title>
-<meta name="description" content="Meal plans, weigh-ins and a safe weight cut, built for boxing, MMA, BJJ and Muay Thai.">
+<title>CORNER: Fight Camp Nutrition and Weight Cut Coach</title>
+<meta name="description" content="Make weight and feel strong on fight night. A meal plan built for your body, sport and weigh-in date, ready in 2 minutes.">
+<meta name="theme-color" content="#0e0e12">
+<meta property="og:title" content="CORNER: your corner for fight camp">
+<meta property="og:description" content="Meal plans, weigh-ins and fight week, planned day by day for boxing, MMA, Muay Thai, BJJ and wrestling.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header class="bar">
-  <a class="brand" href="index.html"><img src="icon.svg" alt="" width="28" height="28">CORNER</a>
+
+<header class="wrap bar">
+  <a class="brand" href="index.html"><img src="icon.svg" alt="" width="44" height="44">CORNER</a>
+  <span class="pill">Coming soon to iPhone</span>
 </header>
 
 <main>
-  <!-- Full-bleed hero. Swap web/hero.jpg for a wide fight photo (2000 px+). -->
+  <!-- Split hero: the message on one side, the real product on the other. -->
   <section class="hero">
-    <div class="hero-inner">
-      <h1>Make weight. Fight strong.</h1>
-      <p>Meal plans, weigh-ins and a safe weight cut, built for fighters.</p>
-      <!-- Swap for the App Store link once the app is live. -->
-      <a class="button" href="#" aria-disabled="true" role="link">Coming soon to the App Store</a>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Fight Camp Nutrition</p>
+        <h1>Your corner<br>for <span class="accent">fight camp.</span></h1>
+        <ul class="questions">
+          <li>What can I eat today?</li>
+          <li>How do I keep my strength while I cut?</li>
+          <li>Am I on pace for the scale?</li>
+          <li>What do I do in fight week?</li>
+          <li>What do I eat after the weigh-in?</li>
+        </ul>
+        <p class="lead">Make weight and feel strong on fight night. Your plan is built for your body, sport and weigh-in date, and it's ready in 2 minutes.</p>
+        <a class="button" href="#how">See how it works</a>
+        <p class="button-note">Launching on the App Store soon.</p>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <!-- Today screen -->
+        <div class="phone">
+          <div class="island"></div>
+          <div class="screen">
+            <div class="title">Today</div>
+            <div class="m-countdown-top"><span class="num m-gold">21</span><span><b>days</b>to weigh-in</span></div>
+            <div class="m-card m-row">
+              <div class="m-ring">
+                <svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="35" fill="none" stroke="#26262e" stroke-width="8"/><circle cx="42" cy="42" r="35" fill="none" stroke="#e0323f" stroke-width="8" stroke-linecap="round" stroke-dasharray="219.9" stroke-dashoffset="74.8"/></svg>
+                <div class="center"><span class="num big" data-roll-from="2450">1,240</span><span class="small">kcal left</span></div>
+              </div>
+              <div class="m-macro" style="flex:1">
+                <div class="m-between"><b>Protein</b><i>112 / 160 g</i></div>
+                <div class="m-bar"><span style="width:70%;background:#e0323f"></span></div>
+                <div class="m-between"><b>Carbs</b><i>140 / 280 g</i></div>
+                <div class="m-bar"><span style="width:50%;background:#7eb0d6"></span></div>
+                <div class="m-between"><b>Fat</b><i>38 / 70 g</i></div>
+                <div class="m-bar"><span style="width:54%;background:#e3b04b"></span></div>
+              </div>
+            </div>
+            <div class="m-card" style="display:grid;gap:10px">
+              <div class="m-label m-gold">Next meal · 18:30 · Dinner</div>
+              <div class="m-next"><span class="tile protein"><svg viewBox="0 0 24 24"><path d="M7 2v8a2 2 0 0 0 2 2v10h2V12a2 2 0 0 0 2-2V2h-1.5v6h-1V2H9v6H8V2zm10 0c-1.7 0-3 2.2-3 5.5V13h2v9h2V2z"/></svg></span><div class="name"><span class="pw">Chicken</span>, rice and broccoli</div></div>
+              <div class="m-between"><span class="m-label">640 kcal · 48 g protein</span><span class="m-pill">Log it</span></div>
+            </div>
+          </div>
+          <div class="m-tabs"><span class="on"></span><span></span><i class="plus"></i><span></span><span></span></div>
+        </div>
+
+        <!-- Fight week screen (wide screens only) -->
+        <div class="phone back">
+          <div class="island"></div>
+          <div class="screen">
+            <div class="title">Fight week</div>
+            <div class="m-days">
+              <div>Mon<b>17</b></div><div class="today">Tue<b>18</b></div><div>Wed<b>19</b></div><div>Thu<b>20</b></div><div class="weigh">Fri<b>21</b></div><div>Sat<b>22</b></div><div>Sun<b>23</b></div>
+            </div>
+            <div class="m-card">
+              <div class="m-task"><span class="m-check done"></span><div><div class="t">Weigh in each morning</div><div class="d">After the toilet, before food.</div></div></div>
+              <div class="m-task"><span class="m-check done"></span><div><div class="t">Protein at every meal</div><div class="d">A palm-sized portion each meal.</div></div></div>
+              <div class="m-task"><span class="m-check"></span><div><div class="t">Shop and prep your food</div><div class="d">Use the shop picks list.</div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="section">
-    <h2>Your corner for fight camp</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>A plan that fits your camp</h3>
-        <p>Meals and grocery lists built around your training days, weigh-in date and the foods you like.</p>
+  <section class="sports" aria-label="Made for">
+    <div class="wrap">
+      <ul><li>Boxing</li><li>MMA</li><li>Muay Thai</li><li>BJJ</li><li>Wrestling</li><li>Gym Athletes</li></ul>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2>Tell it your weight, sport and weigh-in date. It plans the rest.</h2>
+        <p>No templates. Every calorie, meal and task is built from your body, your training and your days to the scale.</p>
       </div>
-      <div class="card">
-        <h3>Log in seconds</h3>
-        <p>Tap a meal from your plan, scan a barcode or type it in. See what's left for today at a glance.</p>
+
+      <div class="row">
+        <div class="row-text">
+          <h3>Meals built around you</h3>
+          <p>Every meal fits your targets, your training days and the foods you like. Log it in one tap.</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Fuel timed around your training</li>
+            <li><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Allergies and diet rules respected</li>
+            <li><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Grocery list made for you</li>
+          </ul>
+        </div>
+        <div class="row-art" aria-hidden="true">
+          <div class="phone">
+            <div class="island"></div>
+            <div class="screen">
+              <div class="title">Your plan</div>
+              <div class="m-chips"><span class="m-chip">Grocery list</span><span class="m-chip">Personalise plan</span><span class="m-chip">Fight week</span></div>
+              <div class="m-card">
+                <div class="m-meal"><span class="tile carbs"><svg viewBox="0 0 24 24"><path d="M12 9a6 6 0 0 0-6 6h12a6 6 0 0 0-6-6zM11 3h2v4h-2zM3 17h18v2H3zM4.2 7.6l1.4-1.4 2.1 2.1-1.4 1.4zM16.3 8.3l2.1-2.1 1.4 1.4-2.1 2.1z"/></svg></span><div><div class="slot">07:30 · Breakfast</div><div class="name">Porridge with milk, banana and <span class="pw">yoghurt</span></div></div></div>
+                <div class="m-meal"><span class="tile protein"><svg viewBox="0 0 24 24"><path d="M7 2v8a2 2 0 0 0 2 2v10h2V12a2 2 0 0 0 2-2V2h-1.5v6h-1V2H9v6H8V2zm10 0c-1.7 0-3 2.2-3 5.5V13h2v9h2V2z"/></svg></span><div><div class="slot">12:30 · Lunch</div><div class="name"><span class="pw">Chicken</span>, rice and broccoli</div></div></div>
+                <div class="m-meal"><span class="tile protein"><svg viewBox="0 0 24 24"><path d="M2 12c2.6-3.7 7.6-6 12-3.6L18.5 5v14L14 15.6C9.6 18 4.6 15.7 2 12zm5-.8a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg></span><div><div class="slot">18:30 · Dinner</div><div class="name"><span class="pw">Salmon</span>, potatoes and broccoli</div></div></div>
+              </div>
+              <div class="m-card m-between"><span class="m-label">Today's plan</span><span><span class="num" style="font-size:20px">2,450</span> kcal</span></div>
+            </div>
+            <div class="m-tabs"><span></span><span class="on"></span><i class="plus"></i><span></span><span></span></div>
+          </div>
+        </div>
       </div>
-      <div class="card">
-        <h3>Cut safely</h3>
-        <p>Weekly check-ins adjust your calories to how your body is really responding. No crash diets.</p>
+
+      <div class="row flip">
+        <div class="row-text">
+          <h3>Know you'll make weight</h3>
+          <p>Weigh in each morning. Each week, CORNER checks your trend and adjusts your calories, so you reach the scale on time without guessing.</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>See if you're on pace, every day</li>
+            <li><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Energy, sleep and hunger tracked weekly</li>
+            <li><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Scan a barcode or log in two taps</li>
+          </ul>
+        </div>
+        <div class="row-art" aria-hidden="true">
+          <div class="phone">
+            <div class="island"></div>
+            <div class="screen">
+              <div class="title">Progress</div>
+              <div class="m-card" style="display:grid;gap:8px">
+                <div class="m-between"><span class="m-label">Weight trend</span><span class="m-ok">On pace</span></div>
+                <svg viewBox="0 0 240 110" style="width:100%;height:auto">
+                  <line x1="0" y1="18" x2="240" y2="92" stroke="#e3b04b" stroke-width="1.5" stroke-dasharray="4 5"/>
+                  <polyline points="0,14 30,22 60,26 90,36 120,42 150,50 180,60 210,66 240,74" fill="none" stroke="#e0323f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="m-between m-label"><span>Camp start</span><span class="m-gold">Weigh-in</span></div>
+              </div>
+              <div class="m-card" style="display:grid;gap:6px">
+                <div class="m-label">Week 3 check-in</div>
+                <div style="font-weight:600">Calories adjusted for next week</div>
+                <div class="m-between"><span class="m-label">Daily target</span><span><span class="num" style="font-size:20px">2,450</span> kcal</span></div>
+              </div>
+              <div class="m-card m-between"><span class="m-label">Logging streak</span><span><span class="num m-gold" style="font-size:20px">14</span> days</span></div>
+            </div>
+            <div class="m-tabs"><span></span><span></span><i class="plus"></i><span class="on"></span><span></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="row-text">
+          <h3>Fight week, planned for you</h3>
+          <p>What to eat, drink and do each day, right up to the scale.</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>A short task list for each day</li>
+            <li><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Shop picks for the week</li>
+            <li><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>A debrief after the fight, so your next camp goes better</li>
+          </ul>
+        </div>
+        <div class="row-art" aria-hidden="true">
+          <div class="phone">
+            <div class="island"></div>
+            <div class="screen">
+              <div class="title">Fight week</div>
+              <div class="m-card m-countdown"><span class="num">3</span><span>days to weigh-in</span></div>
+              <div class="m-days">
+                <div>Mon<b>17</b></div><div class="today">Tue<b>18</b></div><div>Wed<b>19</b></div><div>Thu<b>20</b></div><div class="weigh">Fri<b>21</b></div><div>Sat<b>22</b></div><div>Sun<b>23</b></div>
+              </div>
+              <div class="m-card">
+                <div class="m-task"><span class="m-check done"></span><div><div class="t">Weigh in each morning</div><div class="d">After the toilet, before food.</div></div></div>
+                <div class="m-task"><span class="m-check done"></span><div><div class="t">Protein at every meal</div><div class="d">A palm-sized portion each meal.</div></div></div>
+                <div class="m-task"><span class="m-check"></span><div><div class="t">Shop and prep your food</div><div class="d">Use the shop picks list.</div></div></div>
+                <div class="m-task"><span class="m-check"></span><div><div class="t">Plan your venue food</div><div class="d">Know what you'll eat after the scale.</div></div></div>
+              </div>
+            </div>
+            <div class="m-tabs"><span class="on"></span><span></span><i class="plus"></i><span></span><span></span></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <p class="safety">CORNER gives general nutrition guidance, not medical advice. Check with a doctor, registered dietitian or your coach before big changes, especially cutting weight for a fight.</p>
+  <section class="section" aria-labelledby="camp-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Your camp</p>
+        <h2 id="camp-title">From day one to the scale</h2>
+      </div>
+      <ol class="timeline">
+        <li><p class="when">Day 1</p><h3>Set up in 2 minutes</h3><p>Your sport, body, training days and weigh-in date. Your plan is ready straight away.</p></li>
+        <li><p class="when">Every week</p><h3>Log and check in</h3><p>Morning weigh-ins and a short check-in keep your plan matched to your body.</p></li>
+        <li><p class="when">Fight week</p><h3>A plan for each day</h3><p>Food, drink and tasks for the last seven days before the scale.</p></li>
+        <li><p class="when">After the fight</p><h3>Debrief</h3><p>How the cut felt and what to change, so your next camp is easier.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section safety" aria-labelledby="safe-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Safe by design</p>
+        <h2 id="safe-title">Built to make weight without wrecking your fight.</h2>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 3.3 3.3-1.4 1.4L11 13.2V6h2z"/></svg></div>
+          <h3>Paced, not crashed</h3>
+          <p>Your plan limits how fast you lose, so you keep your strength for training.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5zm-1 14-4-4 1.4-1.4L11 13.2l5.6-5.6L18 9z"/></svg></div>
+          <h3>An honest cut check</h3>
+          <p>Enter your weight limit, weigh-in time and how you feel. CORNER tells you straight: on track, tight but possible, or not safe to cut.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 17.3 18.2 21l-1.6-7 5.4-4.7-7.2-.6L12 2 9.2 8.7 2 9.3l5.4 4.7-1.6 7z"/></svg></div>
+          <h3>Rewards habits, not kilos</h3>
+          <p>Wins come from logging, checking in and making weight safely, never from how much you dropped.</p>
+        </div>
+      </div>
+      <p class="disclaimer">CORNER gives general nutrition guidance, not medical advice. Check with a doctor, registered dietitian or your coach before big changes, especially cutting weight for a fight.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <div class="section-head"><h2 id="faq-title">Questions</h2></div>
+      <details><summary>Who is CORNER for?</summary><p>Boxers, MMA fighters, Muay Thai, BJJ and wrestling athletes who need to make a weight. Gym athletes can use it too, to cut, build or hold their weight.</p></details>
+      <details><summary>Do I need a fight booked?</summary><p>No. Without a fight date CORNER plans for your goal and training. Add a weigh-in date when you get one and your plan builds around it.</p></details>
+      <details><summary>Is it medical advice?</summary><p>No. It's general guidance based on what you tell it. Talk to a doctor, registered dietitian or your coach before big changes.</p></details>
+      <details><summary>What happens to my data?</summary><p>Your health data is only used to build your plan. You can download it or delete your account and all your data at any time in Settings. Read the <a href="privacy.html">privacy policy</a>.</p></details>
+      <details><summary>When can I get it?</summary><p>CORNER is coming to iPhone soon.</p></details>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2>Make weight. Feel strong on fight night.</h2>
+      <p>Your plan, your meals and your fight week, in your corner.</p>
+      <span class="button secondary" role="note">Coming soon to the App Store</span>
+    </div>
   </section>
 </main>
 
-<footer class="foot">
+<footer class="wrap foot">
+  <a class="brand" href="index.html"><img src="icon.svg" alt="" width="24" height="24">CORNER</a>
+  <span class="spacer"></span>
   <a href="privacy.html">Privacy policy</a>
   <a href="terms.html">Terms of use</a>
-  <!-- Add a contact email link here once you have one (also in src/config/app.ts). -->
 </footer>
+
+<script>
+  // "Numbers that roll": the calories-left number counts down once when the page opens.
+  // Skipped with Reduce Motion on; the final number is in the HTML, so it shows without JavaScript too.
+  (function () {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.querySelectorAll('[data-roll-from]').forEach(function (el) {
+      var to = Number(el.textContent.replace(/\D/g, ''));
+      var from = Number(el.getAttribute('data-roll-from'));
+      var start = null;
+      function step(t) {
+        if (start === null) start = t;
+        var p = Math.min(1, (t - start) / 1200);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(from + (to - from) * eased).toLocaleString('en-GB');
+        if (p < 1) requestAnimationFrame(step);
+      }
+      setTimeout(function () { requestAnimationFrame(step); }, 400);
+    });
+  })();
+</script>
 </body>
 </html>
