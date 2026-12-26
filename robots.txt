@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kjthe31st.github.io/corner-site/sitemap.xml
